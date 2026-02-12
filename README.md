@@ -12,10 +12,6 @@ A creature search application — the fifth and final project in FreeCodeCamp's 
 
 The project only consists of **JavaScript** + **HTML** + **CSS** with **fetch API**, **async/await**, and dynamic DOM manipulation. It was made as a part of FreeCodeCamp's JavaScript Algorithms and Data Structures course.
 
->[My official FCC's Certificate](https://www.freecodecamp.org/certification/fcc058fd235-9bca-44b6-b085-10ee4a9bdda6/javascript-algorithms-and-data-structures-v8)
-
-![Certificate](./public/JavaScript-Algorithms-and-Data-Structures.png)
-
 ---
 
 ## 📋 Project Requirements
@@ -58,7 +54,9 @@ This project fulfills all **14 user stories** from FreeCodeCamp's "Build an RPG 
 
 Even though it was the last project it was relatively easy. A small quick research on how to make an API call to revise and the same quick implementation. But what took the most time is my design. I did fully CSS pokedex implementation. I sat for hours building block by block fixing everything to proper width and height. I think it looks pretty neatly.
 
-![Page Gif](./public/demo.gif)
+| **RPG Creature Search App Preview** |
+|---|
+| ![Page Gif](./public/demo.gif) |
 
 <div align="right"><i>submitted to FreeCodeCamp on Dec 26, 2024</i></div>
 
@@ -69,4 +67,6 @@ Even though it was the last project it was relatively easy. A small quick resear
 [![Live Demo](https://img.shields.io/badge/demo-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rue-eru.github.io/FCC-JS-5-RPG-creature-search-app/)
 ---
 
-*Part of my [FreeCodeCamp journey](https://www.freecodecamp.org/certification/fcc058fd235-9bca-44b6-b085-10ee4a9bdda6/javascript-algorithms-and-data-structures-v8)*
+| My official [FreeCodeCamp JavaScript Algorithms and Data Structures Certificate](https://www.freecodecamp.org/certification/fcc058fd235-9bca-44b6-b085-10ee4a9bdda6/javascript-algorithms-and-data-structures-v8) |
+|---|
+| ![Certificate](./public/JavaScript-Algorithms-and-Data-Structures.png) |
